@@ -1,0 +1,12 @@
+package com.pm.patientservice.mapper;
+
+import com.pm.patientservice.dto.responseDto.PatientResponseDTO;
+import com.pm.patientservice.model.Patient;
+
+public class PatientMapper {
+    public static PatientResponseDTO toDTO(Patient patient) {
+        return new PatientResponseDTO(patient.getId().toString(), patient.getName(), patient.getEmail(),
+                patient.getAddress(),
+                patient.getDateOrBirth().toString());
+    }
+}

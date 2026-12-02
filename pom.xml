@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!--
+        Aggregator only: it lists the services so they open together in the IDE and can be built
+        with one command from this folder (./mvnw verify). It is NOT a <parent> of the services,
+        so every service stays a standalone project with its own Spring Boot version, dependencies
+        and wrapper. It can also be built or run on its own from inside its own folder.
+    -->
+    <groupId>com.pm</groupId>
+    <artifactId>patient-management</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>patient-management</name>
+
+    <!-- Add each new microservice folder here, e.g. <module>billing-service</module> -->
+    <modules>
+        <module>patient-service</module>
+    </modules>
+
+</project>
