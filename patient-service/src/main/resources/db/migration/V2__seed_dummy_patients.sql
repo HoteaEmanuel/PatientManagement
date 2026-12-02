@@ -1,4 +1,4 @@
-INSERT INTO patient (id, name, email, address, phone, date_or_birth, register_data, created_at, updated_at)
+INSERT INTO patient (id, name, email, address, phone, date_or_birth, register_date, created_at, updated_at)
 VALUES ('5ff6f9d0-1120-4ce5-9dd5-800e7b747d98', 'Olivia Martinez', 'olivia.martinez84@gmail.com',
         '218 Maple Grove Ave, Springfield, IL 62704', '(217) 555-0142', '1984-03-12', '2023-02-14',
         '2023-02-14 09:12:41', '2023-02-14 09:12:41'),

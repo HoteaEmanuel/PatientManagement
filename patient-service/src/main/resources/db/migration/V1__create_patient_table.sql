@@ -6,7 +6,7 @@ CREATE TABLE patient
     address       VARCHAR(255) NOT NULL,
     phone         VARCHAR(255) NOT NULL,
     date_or_birth DATE         NOT NULL,
-    register_data DATE         NOT NULL,
+    register_date DATE         NOT NULL,
     created_at    TIMESTAMP(6),
     updated_at    TIMESTAMP(6),
     PRIMARY KEY (id),

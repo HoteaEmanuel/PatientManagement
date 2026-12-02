@@ -1,0 +1,12 @@
+### PUT request to update a patient (id is a seeded patient; registerDate cannot be changed)
+PUT http://localhost:4000/api/patients/5ff6f9d0-1120-4ce5-9dd5-800e7b747d98
+Content-Type: application/json
+
+{
+  "name": "Olivia Martinez-Smith",
+  "email": "olivia.martinez84@gmail.com",
+  "address": "218 Maple Grove Ave, Springfield, IL 62704",
+  "phone": "(217) 555-0142",
+  "dateOfBirth": "1984-03-12"
+}
+###

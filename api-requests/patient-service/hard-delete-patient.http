@@ -1,0 +1,3 @@
+### DELETE request to permanently delete a patient, active or soft-deleted (NOT reversible)
+DELETE http://localhost:4000/api/patients/07c203a7-f8e5-457d-aae9-cb131694e432/permanent
+###
